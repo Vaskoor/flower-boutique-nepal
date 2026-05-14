@@ -1,18 +1,13 @@
 # Changelog
 
-All notable changes to this project will be documented in this file.
-
-## [Unreleased]
+## Unreleased — May 2026
 
 ### Added
-- Initial project setup
-- Core functionality implementation
-- Database schema and migrations
-- CI/CD pipeline configuration
+- Festival calendar with delivery cutoffs and demand banners
+- Reviews API with purchase verification and validation
+- README rewritten as a plain professional reference
 
-### Changed
-- README documentation updates
-- Dependency version updates
+## 2026-07-17
 
-### Fixed
-- Minor bug fixes and improvements
+### Added
+- Initial release: storefront, cart, checkout, tracking, blog
