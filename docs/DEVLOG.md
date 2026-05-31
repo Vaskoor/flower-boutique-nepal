@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-05-31
+
+- docs: README operations section
+
 ## 2026-05-27
 
 - fix: rating validation rejects non-integers
